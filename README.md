@@ -1,75 +1,43 @@
-# 👋 Olá, eu sou o Vitor Eduardo
+# Vitor Eduardo
 
-Sou estudante de **Engenharia de Controle e Automação** e desenvolvo projetos voltados para tecnologia, produtividade e soluções práticas, desde sistemas web em produção até ferramentas de automação e análise de dados.
+**Engenharia Elétrica e Ciência da Computação**
 
-Gosto de trabalhar com lógica, organização e clareza. Para mim, tecnologia é sobre resolver problemas reais da forma mais eficiente possível.
+Boa parte do que eu programo nasce de alguma coisa que vejo dar trabalho no dia a dia. Na minha igreja, por exemplo, organizar uma escala envolve gente, horários, funções e vagas. Foi daí que nasceu a Torre. Comecei com um site de inscrição ligado a uma planilha. Hoje, meu trabalho é fazer o site e o quadro da equipe mostrarem a mesma escala sem ninguém precisar digitar tudo duas vezes.
 
----
+## Projetos
 
-## O que eu faço hoje
-- Desenvolvimento Web (HTML, CSS, JavaScript)
-- Automação e ferramentas com **Python**
-- Uso e configuração de **Linux (Ubuntu)**
-- Projetos de **machine learning** e análise de dados
-- Estruturas lógicas e organização de sistemas
-- Construção de aplicações internas e ferramentas de apoio técnico
+| Projeto | O que construí |
+| :-- | :-- |
+| [Torre 24/7](https://github.com/vitor-eduardo-dev/Torre) | O código público da primeira versão liga as inscrições ao Google Sheets. Na versão atual, em piloto, a inscrição é confirmada quando há vaga, e o quadro da equipe se atualiza sozinho. |
+| [Discipline](https://github.com/vitor-eduardo-dev/discipline) | API em Python para acompanhar hábitos, histórico e sequências. O código está aberto sob licença MIT. |
+| Sistema de Cantina | Uma aplicação web que funciona offline para registrar vendas e organizar caixa. O ponto do projeto é não depender de internet para continuar atendendo. |
+| Gerenciador de EBD | Ferramenta para organizar turmas, registrar presença e acompanhar visitantes na Escola Bíblica Dominical. |
+| AdvogaIA | Protótipo que usa documentos e jurisprudência como base para montar minutas de parecer. O fluxo de geração foi testado com respostas simuladas; a qualidade do modelo real ainda está em avaliação. |
 
----
+## Por dentro da Torre
 
-##  Projetos em Destaque
+O banco é a referência da escala. O Google Sheets virou o quadro de trabalho da equipe, não um segundo lugar para controlar vagas. No piloto, testei o ciclo completo: inscrição, reenvio sem duplicar, cancelamento com justificativa e devolução da vaga.
 
-### - **Sistema de Inscrições da Torre** — *Concluído e em uso*
-Aplicação web para gestão de turnos e funções, com validação automática e integrações via Apps Script.  
-👉 [Repositório](https://github.com/vitor-eduardo-dev/Torre)
+```mermaid
+flowchart LR
+    SITE["Site de inscrição"] -->|"Inscrição ou consulta"| API["API"]
+    API -->|"Confirma e grava a vaga na mesma transação"| DB[("PostgreSQL")]
+    SCRIPT["Apps Script"] -->|"Busca a versão atual da escala"| API
+    SCRIPT -->|"Atualiza sem perder a formatação"| QUADRO["Quadro no Google Sheets"]
+```
 
-### - **Tracker** — *Em desenvolvimento*
-Ferramenta de acompanhamento de metas e produtividade.  
-Preview em breve.
+## Como meu trabalho mudou em 2026
 
-### - **Chatbot Unleashed** — *Em desenvolvimento*
-Chatbot capaz de interpretar dados e gerar análises automáticas.
+![Primeira Torre com planilha; API do Discipline; sistemas para cantina e EBD; piloto integrado da Torre e geração estruturada no AdvogaIA.](assets/evolucao-2026.svg)
 
-### - **Dashboard com ML** — *Em desenvolvimento*
-Painel inteligente para explorar dados e extrair insights profundos.
+**Python** é onde mais desenvolvo APIs, automações e protótipos de IA. **TypeScript e JavaScript** são minha base nas interfaces e integrações. Na Torre, também uso **SQL/PostgreSQL** para trabalhar com vagas e inscrições e **Apps Script** para atualizar o quadro.
 
----
+## Atividade em 2026
 
-## Tecnologias que uso
+![Calendário de commits no histórico público de Torre e Discipline, em que os dias com mais commits têm verde mais forte.](assets/atividade-publica-2026.svg)
 
-**Desenvolvimento:**  
-HTML • CSS • JavaScript • Git • GitHub  
+![Torre: 10 commits; Discipline: 5 commits.](assets/projetos-publicos-2026.svg)
 
-**Back-end / Automação:**  
-Python • Google Apps Script  
+Os gráficos acima mostram commits nos repositórios públicos **Torre** e **Discipline**, não horas de trabalho nem todo o meu GitHub. Parte do trabalho do ano ficou em branches, repositórios privados ou no meu computador. O [gráfico oficial do perfil](https://github.com/vitor-eduardo-dev?tab=overview&from=2026-12-01&to=2026-12-31) segue outra contagem.
 
-**Sistemas:**  
-Ubuntu / Linux • Windows  
-
-**IA / Dados:**  
-TensorFlow • Machine Learning básico • Análise e visualização de dados  
-
----
-
-## Sobre mim
-
-Sou estudante de Engenharia de Controle e Automação e sempre fui movido pela vontade de entender como as coisas funcionam, máquinas, sistemas, lógica, comportamento humano e até os erros. Acredito que tudo deixa uma marca e que cada experiência, boa ou ruim, ensina algo que pode ser aplicado depois. Isso moldou minha forma de aprender e trabalhar: sempre buscando melhorar, entender a causa real dos problemas e evitar que eles se repitam.
-
-Gosto de tecnologia porque ela permite transformar raciocínio em solução.  
-Por isso me envolvi com desenvolvimento web, automação com Python, Linux (Ubuntu), machine learning e criação de ferramentas práticas. Para mim, programar não é apenas escrever código, é organizar, dar clareza e resolver o que antes era confuso, lento ou manual.
-
-Tenho afinidade por projetos que unem lógica e utilidade, como o sistema de inscrições que desenvolvi e que já está em produção, o Tracker que estou estruturando para produtividade e as ferramentas de análise de dados que venho desenvolvendo. Gosto de pensar o fluxo, documentar, organizar e deixar o processo enxuto e fácil de manter.
-
-Busco sempre agir com proatividade, responsabilidade e transparência. Prefiro resolver bem uma tarefa do que entregar algo pela metade. E valorizo muito o aprendizado contínuo, tanto em engenharia quanto em TI, porque acredito que evoluir tecnicamente também é evoluir como pessoa.
-
-Atualmente, estou estruturando meu portfólio e aprofundando meus estudos em IA, automação e sistemas inteligentes, com o objetivo de criar soluções cada vez mais úteis, robustas e aplicáveis na prática.
-
----
-
-## 📫 Como falar comigo
-- **Email:** vitoreduardo03@hotmail.com  
-- **LinkedIn:** *indisponível no momento*  
-- **GitHub:** você já está aqui 🙂
-
----
-
-### Obrigado por visitar meu perfil! 
+**Contato:** [vitoreduardo03@hotmail.com](mailto:vitoreduardo03@hotmail.com)
